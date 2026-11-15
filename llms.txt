@@ -1,0 +1,19 @@
+# fieldservice-domain-ownership
+
+> Typed field-service onboarding with TXT domain ownership and owner lookup
+
+## What this repository proves
+
+User outcome: A typed workflow that proves a company domain before connecting its work-order owner.
+Use case: field-service onboarding
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: typescript
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: dns.domain.add, dns.record.upsert, dns.domain.verify, auth.user.get_by_email
+Runnable entry points: see README.md
+Verification sources: `src/domain_ownership.test.ts`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
