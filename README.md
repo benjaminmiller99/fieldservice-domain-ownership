@@ -43,3 +43,7 @@ That's the minimal version. Before you run it for real, note the details below a
 **Account & key**
 
 **Fieldservice Domain Ownership:** One key from the [Infrai console](https://infrai.cc) (Google/GitHub sign-in, **$2 sign-up credit**) covers every capability under one wallet and one bill. Account, credit and limits: https://docs.infrai.cc.
+
+## Further reading
+
+- [Manage Vendor Verification TXT Records: Owner and Review-Date Zone Hygiene](docs/manage-vendor-verification-txt-records-owner-and-10ia25.md)
